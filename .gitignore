@@ -567,29 +567,6 @@ pyrightconfig.json
 *noot
 *mies
 
-# Другие названия, которые имеют смысл
-*tests
-*testsdir
-*testsfile
-*testsfiles
-*test
-*testdir
-*testfile
-*testfiles
-*testing
-*testingdir
-*testingfile
-*testingfiles
-*temp
-*tempdir
-*tempfile
-*tempfiles
-*tmp
-*tmpdir
-*tmpfile
-*tmpfiles
-*lol
-
 ### Windows ###
 # Файлы кэша миниатюр Windows
 Thumbs.db
@@ -616,4 +593,4 @@ $RECYCLE.BIN/
 # Ярлыки Windows
 *.lnk
 
-# Конец https://www.toptal.com/developers/gitignore/api/windows,python,pycharm,test
+# Конец https://www.toptal.com/developers/gitignore/api/windows,python,pycharm
