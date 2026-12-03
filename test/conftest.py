@@ -12,3 +12,11 @@ def browser():
 
     with allure.step("Закрыть браузер"):
         browser.quit()
+
+@pytest.fixture
+def api_client() → BoardApi:
+    DataProvider().get_token()
+    return BoardApi(
+        ConfigProvider().get("api", "base_url"),
+        DataProvider().get_token()
+    )
